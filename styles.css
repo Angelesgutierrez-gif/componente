@@ -1,0 +1,56 @@
+body{
+background:#111;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+.card{
+display:flex;
+justify-content:space-between;
+align-items:center;
+width:420px;
+padding:30px;
+border-radius:10px;
+background:linear-gradient(90deg,#2c2c2c,#3a3a3a);
+color:white;
+}
+
+.info h1{
+font-size:48px;
+margin:0;
+}
+
+.info h2{
+margin:5px 0 15px;
+font-weight:400;
+color:#cfcfcf;
+}
+
+.growth{
+display:flex;
+gap:10px;
+font-size:14px;
+}
+
+.percent{
+color:#2ecc71;
+}
+
+.time{
+color:#9e9e9e;
+}
+
+.icon{
+background:#6b4a2e;
+width:70px;
+height:70px;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:28px;
+color:#ff9f43;
+}
